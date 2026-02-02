@@ -32,15 +32,21 @@ public class ObjectPickup : MonoBehaviour
         playerCamera = Camera.main;
         currentHoldDistance = holdDistance;
         Debug.Log("ObjectPickup script initialized. Camera found: " + (playerCamera != null));
+        // let object not move until picked up
+        Physics.autoSimulation = false;
+
     }
 
     void Update()
     {
         if (heldObject == null)
         {
+            
+            
             // Try to pick up object
             if (Input.GetKeyDown(pickupKey))
             {
+                Physics.autoSimulation = true;
                 TryPickupObject();
             }
 
