@@ -55,3 +55,4 @@ public class Door : MonoBehaviour
         Gizmos.DrawWireSphere(transform.position, interactionDistance);
     }
 }
+ 

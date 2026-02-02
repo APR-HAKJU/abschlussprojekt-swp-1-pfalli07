@@ -6,6 +6,7 @@ TagManager:
   tags:
   - CinemachineTarget
   - Moveable
+  - Zahl
   layers:
   - Default
   - TransparentFX
